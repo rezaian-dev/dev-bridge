@@ -135,10 +135,3 @@ The generated `book-cover-art.jpg`, `cover-3d-art.jpg` and `cover-3d-plum.jpg` a
 **برای یادگیری دقیق‌تر، تصمیم‌گیری آگاهانه‌تر و همکاری حرفه‌ای‌تر.**
 
 </div>
-
-<!-- rezaian-dev:shared-conventions -->
-
-## Repository conventions
-
-Shared editor, structure, quality and commit guidelines are documented in [CONTRIBUTING.md](CONTRIBUTING.md). Domain-specific content, licenses and existing public link restrictions remain unchanged.
-<!-- /rezaian-dev:shared-conventions -->
